@@ -1,11 +1,12 @@
 # Welcome to the Lab-FAQs wiki!
 
-Here are the main questions 
-1. Where can I find...? ?
+Questions and Answers: 
 
-~~Alisha~~ Lucas can edit this.
+1. Where can I find the first-aid kit?
+_I don't think we have one currently, let's change that!_
 
-What do I do when we're out of...?
+2. What do I do when we're out of loading dye? GoTaq?
+
 
 Can I use __(this) material?
 
