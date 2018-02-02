@@ -16,3 +16,5 @@ Who can help me with __(this)?
 3. Do I need to add water to the tray when autoclaving tub or pipet tips?
 
 _No. You only need to do this when autoclaving any liquids (such as broth, media, etc.)._
+
+4. What should I do with a chipped beaker? 
