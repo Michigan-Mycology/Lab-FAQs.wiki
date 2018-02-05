@@ -17,4 +17,6 @@ Who can help me with __(this)?
 
 _No. You only need to do this when autoclaving any liquids (such as broth, media, etc.)._
 
-4. What should I do with a chipped beaker? 
+4. What should I do with a chipped beaker?
+
+5. Where can I find full tip boxes?
