@@ -19,4 +19,4 @@ _No. You only need to do this when autoclaving any liquids (such as broth, media
 
 4. What should I do with a chipped beaker?
 
-5. Where can I find full tip boxes?
+5. Where can I find full tip and/or tube boxes?
