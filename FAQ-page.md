@@ -1,6 +1,6 @@
 # Welcome to the Lab-FAQs wiki!
 
-**Questions and Answers: **
+**Questions and Answers:**
 
 1. Where can I find the first-aid kit?
 
