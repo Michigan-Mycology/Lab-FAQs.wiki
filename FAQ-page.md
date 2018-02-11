@@ -22,3 +22,5 @@ _No. You only need to do this when autoclaving any liquids (such as broth, media
 5. Where can I find full tip and/or tube boxes?
 
 6. What should I do when the gel rigs have been used x number of times? How and when should I change the buffer?
+
+7. Can 6x loading dye be used in place of 3x loading dye if the 3x loading dye is out?
