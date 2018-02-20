@@ -12,7 +12,7 @@
     * If the beaker can still be used without causing injury then we will continue using it. If the beaker is no longer functional then it should be placed into the broken glass container
 5. Where can I find full tip and/or tube boxes?
     * Tip and tube boxes that are ready to be used are found in ascending order from left to right on the shelf above the water bath. Once these supplies are getting low please inform someone that we need more either by writing it on the to-do list on the whiteboard or telling the lab manager. 
-6. What should I do when the gel rigs have been used **x** number of times? How and when should I change the buffer?
+6. What should I do when the gel rigs have been used ***X*** number of times? How and when should I change the buffer?
     * We use the buffer in the gel rigs for 10 gels (indicated by the tick marks). After 10 gels buffer can be poured down the drain. Then the gel rig is filled with fresh 1X TAE.
 7. Can 6x loading dye be used in place of 3x loading dye if the 3x loading dye is out?
     * 3x loading dye is 6x mixed with equal volume of glycerol. The reason that we use a lower x loading is to make it last and to make the gels easier to visualize. However, when we are running low on supplies please let someone know so that we can keep the lab running smoothly.
